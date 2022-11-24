@@ -37,12 +37,12 @@ a00001010
 Instructions are allowed in multiple forms:
 - Binary
 - Word
-- Expression\
+- Expression
 
 Instructions may have the following parameters:
 - `Variable`: Self explaining.
 - `Register`: one of the CPUs Registers. Can be `A`, `B`, `C` or `D`.
-- `Flags`: Can be `<`, `>` or `=`.\
+- `Flags`: Can be `<`, `>` or `=`.
 
 **Binary** instructions always start with an `i`. Every `r` represents a register bit. Every `f` represents a flag bit. Every `x` is arbitrary.
 
