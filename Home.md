@@ -1,1 +1,1 @@
-Welcome to the BEPL wiki!
+[Go the documentation](https://github.com/Asecave/BEPL/wiki/Docs)
