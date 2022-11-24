@@ -50,6 +50,7 @@ Instructions may have the following parameters:
 Loads a byte from memory into a given register.
 ```
 i0000rrxx;
+axxxxxxxx;
 
 LOAD(V, R);
 ```
@@ -80,7 +81,7 @@ ADD(R, R, R);
 - R: `Register` with the second addend.
 - R: `Register` where the sum should be stored.
 
-### Instruction: Subtract
+### Instruction: SUB
 Subtracts the values of two given registers.
 ```
 i0011rrrr;
@@ -114,7 +115,7 @@ DEC(R);
 Compares the values of two given registers.
 ```
 i0110rrrr;
-i1011rrff;  # See JUMP IF Instruction
+i1011rrff;  # See IF Instruction
 ```
 
 ### Instruction: _RESULT (binary only)_
@@ -123,3 +124,58 @@ Determines where the result of the ADD or SUB instruction should be stored. This
 i0111rrxx;
 ```
 
+### Instruction: IN
+Loads a byte from the input component into a given register.
+```
+i1000rrxx;
+
+IN(R);
+```
+R: `Register` where the input should be stored.
+
+### Instruction: OUT
+Writes a byte from a given register into the output component.
+```
+i1001rrxx;
+
+OUT(R);
+```
+R: `Register` which byte should be written.
+
+### Instruction: JUMP
+Changes the position in memory to the address stored in a given register.
+```
+i1010rrxx;
+
+JUMP(R);
+```
+R: `Register` where the new memory address is stored in.
+
+### Instruction: IF
+Jumps to an address stored in a given register, depending on whether the result of the comparison matches the flags. In binary, this instruction can only be written directly after an COMPARE instruction.
+```
+i0110rrrr;  # See COMPARE instruction
+i1011rrff;
+
+IF(R, F, R);
+```
+R: `Register` with the first value which should be compared.
+F: `Flags` determining when the jump should be triggered.
+R: `Register` with the second value which should be compared.
+
+### Instruction: CLASS
+Changes the class address to an address stored in a given register. A class is a different location in memory, each with 256 bytes of space. There are 256 cell addresses, so the maximum program size is about 32kib. Note that a different class is like a new program. Transferring values from one class to another is only possible by storing them in registers first.
+```
+i1100rrxx;
+
+CLASS(R);
+```
+R: `Register` with the new class address.
+
+### Instruction: HALT
+Stops the clock. This instruction is irreversible by code.
+```
+i1101xxxx;
+
+HALT;
+```
