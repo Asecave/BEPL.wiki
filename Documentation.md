@@ -1,4 +1,3 @@
-# BEPL Docs
 These are the docs for the BEPL Compiler and language.
 ## Syntax: Structures
 ### Structure: Class
