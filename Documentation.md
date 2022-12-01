@@ -39,7 +39,6 @@ Instructions are allowed in multiple forms:
 - Expression
 
 Instructions may have the following parameters:
-- `Variable`: Self explaining.
 - `Register`: one of the CPUs Registers. Can be `A`, `B`, `C` or `D`.
 - `Flags`: Can be `<`, `>` or `=`.
 
@@ -51,10 +50,9 @@ Loads a byte from memory into a given register.
 i0000rrxx;
 axxxxxxxx;
 
-LOAD(V, R);
+LOAD(R);
 ```
 The LOAD Instruction has two parameters:
-- V: `Variable` that should be loaded.
 - R: `Register` where the value of the variable should be put in.
 
 ### STORE
@@ -63,10 +61,9 @@ Stores a byte from a given register into memory.
 i0001rrxx;
 axxxxxxxx;
 
-STORE(R, V);
+STORE(R);
 ```
 - R: `Register` that should be stored in the memory.
-- V: `Variable` where the value should be stored.
 
 ### ADD
 Adds the values of two given registers.
