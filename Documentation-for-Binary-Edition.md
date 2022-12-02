@@ -1,18 +1,4 @@
-These are the docs for the BEPL Compiler and language.
-## Syntax: Structures
-### Structure: Class
-Every Program starts with a class declaration:
-```
-Class {
-```
-'Class' is a name.
-At the end of the class, set a closing bracket:
-```
-}
-```
-Classes can be a maximum of 256 bytes long. You can have up to 256 different classes. The First class in the file will be executed first when you start the program. This is the main class.\
-You can define multiple classes by just starting a new class under the closing bracket of the previous class.\
-Between the brackets comes your code.
+These are the binary specific docs for the BEPL Compiler and language.
 
 ## Syntax: Comments
 Comments start with a `#`. Everything behind this character will be ignored.
@@ -37,6 +23,8 @@ Instructions are allowed in multiple forms:
 - Binary
 - Word
 - Expression
+
+For the convenience of programming, there is also the *word* version of the command, for example `LOAD(R);`
 
 Instructions may have the following parameters:
 - `Register`: one of the CPUs Registers. Can be `A`, `B`, `C` or `D`.
