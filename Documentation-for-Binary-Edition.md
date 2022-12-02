@@ -10,7 +10,7 @@ There are different types of bytes:
 - Number: Prefix `n`.
 - Character: Prefix `c`.
 
-### Examples
+### Example
 **Instruction:**
 ```
 i00010100
@@ -19,11 +19,6 @@ a00001010
 ```
 
 ## Syntax: Instructions
-Instructions are allowed in multiple forms:
-- Binary
-- Word
-- Expression
-
 For the convenience of programming, there is also the *word* version of the command, for example `LOAD(R);`
 
 Instructions may have the following parameters:
