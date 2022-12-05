@@ -54,7 +54,7 @@ Adds the values of two given registers.
 i0010rrrr;
 i0111rrxx;  # See RESULT instruction
 
-ADD(R, R, R);
+ADD(RRR);
 ```
 - R: `Register` with the first addend.
 - R: `Register` with the second addend.
@@ -66,7 +66,7 @@ Subtracts the values of two given registers.
 i0011rrrr;
 i0111rrxx;  # See RESULT Instruction
 
-SUB(R, R, R);
+SUB(RRR);
 ```
 - R: `Register` with the subtrahend.
 - R: `Register` with the minuend.
@@ -136,7 +136,7 @@ Jumps to an address stored in a given register, depending on whether the result 
 i0110rrrr;  # See COMPARE instruction
 i1011rrff;
 
-IF(R, F, R);
+IF(RFR);
 ```
 R: `Register` with the first value which should be compared.
 F: `Flags` determining when the jump should be triggered.
