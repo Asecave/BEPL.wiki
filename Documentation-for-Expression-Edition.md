@@ -1,5 +1,12 @@
 This is the documentation for the version of BEPL that uses expressions, so the code is more readable. It aims for bigger programs.
 
+# Comments
+Used for code documentation.
+```
+# Comment
+```
+Comments are defined by a leading `#`. Everything after that will be ignored.
+
 # Class
 A class has a total storage of 256 bytes. You can address 256 different classes with the `class` command. A class is defined with square brackets:
 ```
@@ -21,3 +28,15 @@ var <variableName> = <value (number or character)>
 ```
 Variables can be used by different commands.
 
+# Arithmetic
+There are four different basic arithmetic commands:
+- add
+- subtract
+- increment
+- decrement
+
+The ALU can only perform these, and therefore other operations require a loop and are less efficient.
+```java
+sum = summandA + summandB # the sum of summandA and summandB is stored in sum.
+
+```
