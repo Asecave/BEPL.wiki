@@ -36,7 +36,7 @@ There are four different basic arithmetic commands:
 - decrement
 
 The ALU can only perform these, and therefore other operations require a loop and are less efficient.
-```java
+```python
 sum = summandA + summandB # the sum of summandA and summandB is stored in sum.
 
 ```
