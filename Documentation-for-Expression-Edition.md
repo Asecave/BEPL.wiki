@@ -57,7 +57,7 @@ goto location # jumps from here
 ```
 
 # Conditions
-```
+```java
 if (valueA [</=/>] valueB) {
 ...
 } else {
