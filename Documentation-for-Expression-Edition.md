@@ -38,5 +38,12 @@ There are four different basic arithmetic commands:
 The ALU can only perform these, and therefore other operations require a loop and are less efficient.
 ```python
 sum = summandA + summandB # the sum of summandA and summandB is stored in sum.
-
+difference = minuend - subtrahend # same for subtraction
+value++ # value gets increased by 1
+value-- # value gets decreades by 1
 ```
+**Constants** are also allowed, for example:
+
+`y = x + 5`
+
+There is no difference in performance.
