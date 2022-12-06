@@ -55,3 +55,12 @@ goto location # jumps from here
 
 :location # to here
 ```
+
+# Conditions
+```
+if (valueA [</=/>] valueB) {
+...
+} else {
+...
+}
+```
