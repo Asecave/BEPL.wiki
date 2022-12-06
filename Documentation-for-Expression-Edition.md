@@ -47,3 +47,11 @@ value-- # value gets decreades by 1
 `y = x + 5`
 
 There is no difference in performance.
+
+# Jumping
+A destination for the jump can be set by starting with a `:` followed by a name. Jumping is performed with the `goto` command.
+```batch
+goto location # jumps from here
+
+:location # to here
+```
